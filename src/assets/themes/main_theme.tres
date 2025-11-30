@@ -1,0 +1,6 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://cukwkm7hs7a0a"]
+
+[sub_resource type="FontVariation" id="FontVariation_odyq3"]
+
+[resource]
+Label/fonts/font = SubResource("FontVariation_odyq3")

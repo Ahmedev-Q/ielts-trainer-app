@@ -1,0 +1,167 @@
+[gd_scene load_steps=9 format=3 uid="uid://dvpiatdbxaul"]
+
+[ext_resource type="Script" path="res://sctipts/ResultsPage.gd" id="1_y4t8j"]
+[ext_resource type="Texture2D" uid="uid://b83j2clarx18m" path="res://assets/images/black m.png" id="2_71yih"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_00gsa"]
+font_size = 70
+
+[sub_resource type="LabelSettings" id="LabelSettings_rea4u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3rga7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_aadpa"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_v464x"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wbsl3"]
+
+[node name="ResultsPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y4t8j")
+
+[node name="MM" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.305882)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_71yih")
+
+[node name="VB" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -198.0
+offset_top = 92.0
+offset_right = 207.0
+offset_bottom = 221.0
+grow_horizontal = 2
+
+[node name="TitleLabel" type="Label" parent="VB"]
+layout_mode = 2
+text = "Test Results"
+label_settings = SubResource("LabelSettings_00gsa")
+
+[node name="MotivationalLabel" type="Label" parent="VB"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "err"
+label_settings = SubResource("LabelSettings_rea4u")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BadgesGrid" type="GridContainer" parent="VB"]
+layout_mode = 2
+columns = 3
+
+[node name="M" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -618.0
+offset_right = 952.0
+grow_vertical = 0
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="VB" type="VBoxContainer" parent="M"]
+layout_mode = 2
+
+[node name="WpmLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+label_settings = SubResource("LabelSettings_3rga7")
+
+[node name="WpmProgressBar" type="ProgressBar" parent="M/VB"]
+layout_mode = 2
+
+[node name="AccuracyLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+label_settings = SubResource("LabelSettings_aadpa")
+
+[node name="AccuracyProgressBar" type="ProgressBar" parent="M/VB"]
+layout_mode = 2
+
+[node name="TimeLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+label_settings = SubResource("LabelSettings_v464x")
+
+[node name="ErrorsLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+label_settings = SubResource("LabelSettings_wbsl3")
+
+[node name="WeakPointsLabel" type="RichTextLabel" parent="M/VB"]
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+text = "err"
+
+[node name="FeatherRatingContainer" type="HBoxContainer" parent="M/VB"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Feather1" type="TextureRect" parent="M/VB/FeatherRatingContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Feather2" type="TextureRect" parent="M/VB/FeatherRatingContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Feather3" type="TextureRect" parent="M/VB/FeatherRatingContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Feather4" type="TextureRect" parent="M/VB/FeatherRatingContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Feather5" type="TextureRect" parent="M/VB/FeatherRatingContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FinishButtons" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 1357.0
+offset_top = 740.0
+offset_right = 1636.0
+offset_bottom = 780.0
+
+[node name="HomeButton" type="Button" parent="FinishButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "H"
+
+[node name="RetryButton" type="Button" parent="FinishButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "R"
+
+[node name="EnterLevelButton" type="Button" parent="FinishButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "EnterLevel"
+
+[node name="NextLessonButton" type="Button" parent="FinishButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Next Lesson"
+
+[node name="CelebrationParticles" type="CPUParticles2D" parent="."]
+position = Vector2(962, 351)
+emitting = false
+color = Color(1, 0, 0, 1)

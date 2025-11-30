@@ -1,0 +1,152 @@
+[gd_scene load_steps=6 format=3 uid="uid://bxf341re5e3rn"]
+
+[ext_resource type="Script" path="res://sctipts/MainMenu.gd" id="1_jw884"]
+[ext_resource type="PackedScene" uid="uid://ca4bgl8uuqjnw" path="res://scenes/Confirmation.tscn" id="2_8gehh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_a8lrl"]
+font_size = 100
+
+[sub_resource type="LabelSettings" id="LabelSettings_dq14a"]
+font_size = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nixtc"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jw884")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.37, 0.6535, 1, 1)
+
+[node name="IELTS Trainer" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -314.0
+offset_top = 100.0
+offset_right = 314.0
+offset_bottom = 240.0
+grow_horizontal = 2
+text = "IELTS Trainer"
+label_settings = SubResource("LabelSettings_a8lrl")
+
+[node name="LevelsContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -466.0
+offset_top = -50.0
+offset_right = 466.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "1"
+
+[node name="Button2" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "2"
+
+[node name="Button3" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "3"
+
+[node name="Button4" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "4"
+
+[node name="Button5" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "5"
+
+[node name="Button6" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "6"
+
+[node name="Button7" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "7"
+
+[node name="Button8" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "8"
+
+[node name="Button9" type="Button" parent="LevelsContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+text = "9"
+
+[node name="VersionLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -22.3333
+grow_horizontal = 0
+grow_vertical = 0
+label_settings = SubResource("LabelSettings_dq14a")
+
+[node name="Confirmation" parent="." instance=ExtResource("2_8gehh")]
+visible = false
+layout_mode = 1
+
+[node name="CustomLessonBox" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -184.0
+offset_top = 114.0
+offset_right = 190.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="SelectCharsButton" type="Button" parent="CustomLessonBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.0
+disabled = true
+
+[node name="ToggleButton" type="Button" parent="CustomLessonBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/focus = SubResource("StyleBoxEmpty_nixtc")
+text = "Custom Lesson"
+
+[node name="PasteTextButton" type="Button" parent="CustomLessonBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.0
+disabled = true

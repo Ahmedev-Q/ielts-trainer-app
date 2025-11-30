@@ -1,0 +1,75 @@
+[gd_scene load_steps=2 format=3 uid="uid://dixmxpjujeikf"]
+
+[ext_resource type="Script" path="res://carousel_control.gd" id="1_pomgp"]
+
+[node name="CarouselControl" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pomgp")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 967.0
+offset_top = 421.0
+offset_right = 1073.0
+offset_bottom = 521.0
+
+[node name="VFlowContainer" type="VFlowContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Button1" type="Button" parent="MarginContainer/VFlowContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "1"
+
+[node name="Button2" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "2"
+
+[node name="Button3" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "3"
+
+[node name="Button4" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "4"
+
+[node name="Button5" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "5"
+
+[node name="Button6" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "6"
+
+[node name="Button7" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "7"
+
+[node name="Button8" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "8"
+
+[node name="Button9" type="Button" parent="MarginContainer/VFlowContainer"]
+layout_mode = 2
+text = "9"
+
+[node name="LeftArrow" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_left = 844.0
+offset_top = 700.0
+offset_right = 944.0
+offset_bottom = 800.0
+
+[node name="RightArrow" type="Button" parent="."]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_left = 1072.0
+offset_top = 700.0
+offset_right = 1172.0
+offset_bottom = 800.0

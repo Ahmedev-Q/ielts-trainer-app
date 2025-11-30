@@ -1,0 +1,69 @@
+[gd_scene load_steps=4 format=3 uid="uid://br06syuowe6ki"]
+
+[ext_resource type="Script" path="res://scenes/entry_tests/EntryTest.gd" id="1_qgd6h"]
+[ext_resource type="Texture2D" uid="uid://c3b0q0wip26kl" path="res://assets/images/Maintenance.jpg" id="2_npi8u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_66lkj"]
+font_size = 74
+font_color = Color(0.101961, 0.286275, 0.290196, 1)
+
+[node name="level 7" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qgd6h")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_npi8u")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -114.0
+offset_top = 127.0
+offset_right = 114.0
+offset_bottom = 231.0
+grow_horizontal = 2
+text = "level 7"
+label_settings = SubResource("LabelSettings_66lkj")
+
+[node name="SuccessButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -74.0
+offset_top = 57.0
+offset_right = 66.0
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Success Button"
+
+[node name="FailureButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -71.0
+offset_top = 110.5
+offset_right = 69.0
+offset_bottom = 141.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Failure Button"

@@ -1,0 +1,14 @@
+Label
+Timer
+VBoxContainer
+PanelContainer
+HSlider
+AnimationPlayer
+ColorRect
+MarginContainer
+TextureRect
+VideoStreamPlayer
+Control
+Button
+HBoxContainer
+Panel

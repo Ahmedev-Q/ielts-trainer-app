@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3 uid="uid://ce6o8xag6558"]
+
+[ext_resource type="Script" path="res://scenes/components/quiz/Question_MultipleChoice.gd" id="1_q1i7h"]
+
+[node name="QuestionMultipleChoice" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q1i7h")
+
+[node name="VB" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_right = 374.0
+offset_bottom = 258.0
+
+[node name="QuestionLabel" type="Label" parent="VB"]
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="OptionsContainer" type="VBoxContainer" parent="VB"]
+layout_mode = 2
+
+[node name="ExplanationPanel" type="Panel" parent="VB"]
+layout_mode = 2
+
+[node name="ExplanationLabel" type="Label" parent="VB/ExplanationPanel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 22.3333

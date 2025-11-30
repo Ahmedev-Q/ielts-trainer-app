@@ -1,0 +1,61 @@
+[gd_scene load_steps=2 format=3 uid="uid://ca4bgl8uuqjnw"]
+
+[ext_resource type="Script" path="res://sctipts/Confirmation.gd" id="1_uup6v"]
+
+[node name="Confirmation" type="ColorRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.217101, 0.217101, 0.217101, 0.0509804)
+script = ExtResource("1_uup6v")
+
+[node name="P" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.0
+offset_top = -270.0
+offset_right = 208.0
+offset_bottom = -90.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="M" type="MarginContainer" parent="P"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VB" type="VBoxContainer" parent="P/M"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="MassageLabel" type="RichTextLabel" parent="P/M/VB"]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+text = "err"
+
+[node name="InputDialog" type="LineEdit" parent="P/M/VB"]
+visible = false
+layout_mode = 2
+
+[node name="HB" type="HBoxContainer" parent="P/M/VB"]
+layout_mode = 2
+theme_override_constants/separation = 70
+alignment = 1
+
+[node name="ConfirmButton" type="Button" parent="P/M/VB/HB"]
+layout_mode = 2
+text = "Confirm"
+
+[node name="CancelButton" type="Button" parent="P/M/VB/HB"]
+layout_mode = 2
+text = "Cancel"

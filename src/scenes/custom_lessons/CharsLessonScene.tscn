@@ -1,0 +1,456 @@
+[gd_scene load_steps=12 format=3 uid="uid://b0li52n5nek5u"]
+
+[ext_resource type="Script" path="res://scenes/custom_lessons/CharsLessonScene.gd" id="1_ygxvj"]
+[ext_resource type="PackedScene" uid="uid://dki3hicuqbj" path="res://scenes/components/CharacterButton.tscn" id="2_e1lva"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jgb8w"]
+font_size = 26
+font_color = Color(0.38, 0.38, 0.38, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_k5udm"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_hfmfc"]
+device = -1
+keycode = 4194309
+
+[sub_resource type="InputEventKey" id="InputEventKey_xibm6"]
+device = -1
+keycode = 4194310
+
+[sub_resource type="Shortcut" id="Shortcut_c40nf"]
+events = [SubResource("InputEventKey_hfmfc"), SubResource("InputEventKey_xibm6")]
+
+[sub_resource type="LabelSettings" id="LabelSettings_q6qy6"]
+font_color = Color(0.33, 0.33, 0.33, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_f6auc"]
+font_size = 18
+font_color = Color(0.380392, 0.380392, 0.380392, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_wgssa"]
+font_size = 20
+font_color = Color(0.380392, 0.380392, 0.380392, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gyppu"]
+font_size = 23
+font_color = Color(0.275091, 0.275091, 0.275091, 1)
+
+[node name="CharsLessonScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ygxvj")
+
+[node name="CR" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7227, 0.82071, 0.99, 1)
+
+[node name="VB" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -393.0
+offset_top = -210.0
+offset_right = 402.0
+offset_bottom = 222.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="M" type="MarginContainer" parent="VB"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="VB/M"]
+layout_mode = 2
+text = "Chose the litters what you to train on.."
+label_settings = SubResource("LabelSettings_jgb8w")
+
+[node name="RowsContainer" type="VBoxContainer" parent="VB"]
+layout_mode = 2
+
+[node name="Num" type="HBoxContainer" parent="VB/RowsContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="VB/RowsContainer/Num"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_k5udm")
+
+[node name="1" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "1"
+character = "1"
+shift_character = "!"
+
+[node name="2" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "2"
+character = "2"
+shift_character = "@"
+
+[node name="3" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "3"
+character = "3"
+shift_character = "#"
+
+[node name="4" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "4"
+character = "4"
+shift_character = "$"
+
+[node name="5" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "5"
+character = "5"
+shift_character = "%"
+
+[node name="6" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "6"
+character = "6"
+shift_character = "^"
+
+[node name="7" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "7"
+character = "7"
+shift_character = "&"
+
+[node name="8" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "8"
+character = "8"
+shift_character = "*"
+
+[node name="9" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "9"
+character = "9"
+shift_character = "("
+
+[node name="0" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "0"
+character = "0"
+shift_character = ")"
+
+[node name="-" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "-"
+character = "-"
+shift_character = "_"
+
+[node name="=" parent="VB/RowsContainer/Num" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "="
+character = "="
+shift_character = "+"
+
+[node name="Row1" type="HBoxContainer" parent="VB/RowsContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="VB/RowsContainer/Row1"]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_k5udm")
+
+[node name="Q" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "q"
+character = "q"
+shift_character = "Q"
+
+[node name="W" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "w"
+character = "w"
+shift_character = "W"
+
+[node name="E" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "e"
+character = "e"
+shift_character = "E"
+
+[node name="R" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "r"
+character = "r"
+shift_character = "R"
+
+[node name="T" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "t"
+character = "t"
+shift_character = "T"
+
+[node name="Y" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "y"
+character = "y"
+shift_character = "Y"
+
+[node name="U" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "u"
+character = "u"
+shift_character = "U"
+
+[node name="I" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "i"
+character = "i"
+shift_character = "I"
+
+[node name="O" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "o"
+character = "o"
+shift_character = "O"
+
+[node name="P" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "p"
+character = "p"
+shift_character = "P"
+
+[node name="[" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "["
+character = "["
+shift_character = "{"
+
+[node name="]" parent="VB/RowsContainer/Row1" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "]"
+character = "]"
+shift_character = "}"
+
+[node name="Row2" type="HBoxContainer" parent="VB/RowsContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="VB/RowsContainer/Row2"]
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_k5udm")
+
+[node name="A" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "a"
+character = "a"
+shift_character = "A"
+
+[node name="S" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "s"
+character = "s"
+shift_character = "S"
+
+[node name="D" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "d"
+character = "d"
+shift_character = "D"
+
+[node name="F" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "f"
+character = "f"
+shift_character = "F"
+
+[node name="G" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "g"
+character = "g"
+shift_character = "G"
+
+[node name="H" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "h"
+character = "h"
+shift_character = "H"
+
+[node name="J" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "j"
+character = "j"
+shift_character = "J"
+
+[node name="K" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "k"
+character = "k"
+shift_character = "K"
+
+[node name="L" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "l"
+character = "l"
+shift_character = "L"
+
+[node name=";" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = ";"
+character = ";"
+shift_character = ":"
+
+[node name="\'" parent="VB/RowsContainer/Row2" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "'"
+character = "'"
+shift_character = "\""
+
+[node name="Row3" type="HBoxContainer" parent="VB/RowsContainer"]
+layout_mode = 2
+
+[node name="Shift" type="Button" parent="VB/RowsContainer/Row3"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Shift"
+
+[node name="HB" type="HBoxContainer" parent="VB/RowsContainer/Row3/Shift"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = 5.0
+offset_right = 100.0
+offset_bottom = 36.0
+grow_vertical = 0
+alignment = 1
+
+[node name="StartButton" type="Button" parent="VB/RowsContainer/Row3/Shift/HB"]
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+shortcut = SubResource("Shortcut_c40nf")
+text = "Start"
+
+[node name="BackButton" type="Button" parent="VB/RowsContainer/Row3/Shift/HB"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Back"
+
+[node name="HBox" type="HBoxContainer" parent="VB/RowsContainer/Row3/Shift"]
+layout_mode = 0
+offset_left = 113.5
+offset_top = 65.0
+offset_right = 438.5
+offset_bottom = 105.0
+mouse_filter = 0
+
+[node name="WordCountSlider" type="HSlider" parent="VB/RowsContainer/Row3/Shift/HBox"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+min_value = 4.0
+value = 12.0
+
+[node name="WordCountLabel" type="Label" parent="VB/RowsContainer/Row3/Shift/HBox"]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_q6qy6")
+
+[node name="Label" type="Label" parent="VB/RowsContainer/Row3/Shift/HBox"]
+layout_mode = 2
+mouse_filter = 0
+text = "Words Amount"
+label_settings = SubResource("LabelSettings_f6auc")
+
+[node name="Z" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "z"
+character = "z"
+shift_character = "Z"
+
+[node name="X" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "x"
+character = "x"
+shift_character = "X"
+
+[node name="C" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "c"
+character = "c"
+shift_character = "C"
+
+[node name="V" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "v"
+character = "v"
+shift_character = "V"
+
+[node name="B" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "b"
+character = "b"
+shift_character = "B"
+
+[node name="N" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "n"
+character = "n"
+shift_character = "N"
+
+[node name="M" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "m"
+character = "m"
+shift_character = "M"
+
+[node name="," parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = ","
+character = ","
+shift_character = "<"
+
+[node name="Dot" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "."
+character = "."
+shift_character = ">"
+
+[node name="Slash" parent="VB/RowsContainer/Row3" instance=ExtResource("2_e1lva")]
+layout_mode = 2
+text = "/"
+character = "/"
+shift_character = "?"
+
+[node name="SelectedCharsLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 520.0
+offset_top = -199.0
+offset_right = 648.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "err"
+label_settings = SubResource("LabelSettings_wgssa")
+horizontal_alignment = 1
+
+[node name="Delete" type="Label" parent="."]
+layout_mode = 0
+offset_left = 844.0
+offset_top = 192.0
+offset_right = 1052.0
+offset_bottom = 225.0
+text = "Tuoch the keybord"
+label_settings = SubResource("LabelSettings_gyppu")

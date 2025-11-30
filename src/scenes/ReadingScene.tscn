@@ -1,0 +1,123 @@
+[gd_scene load_steps=6 format=3 uid="uid://csoy1spvgcioa"]
+
+[ext_resource type="Script" path="res://sctipts/ReadingScene.gd" id="1_qte6d"]
+[ext_resource type="Texture2D" uid="uid://b83j2clarx18m" path="res://assets/images/black m.png" id="2_bjus3"]
+[ext_resource type="Texture2D" uid="uid://qxi0df05ouu4" path="res://assets/images/٤.png" id="3_ko7rp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vlqgm"]
+font_size = 40
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_cgi5f"]
+
+[node name="ReadingScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qte6d")
+
+[node name="MM" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bjus3")
+
+[node name="M" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -820.5
+offset_right = 820.5
+offset_bottom = 704.0
+grow_horizontal = 2
+
+[node name="VB" type="VBoxContainer" parent="M"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_vlqgm")
+
+[node name="ControlsContainer" type="HBoxContainer" parent="M/VB"]
+layout_mode = 2
+alignment = 2
+
+[node name="TimerStartButton" type="Button" parent="M/VB/ControlsContainer"]
+layout_mode = 2
+tooltip_text = "Start Timer"
+mouse_default_cursor_shape = 2
+text = "Start"
+
+[node name="TimerPauseButton" type="Button" parent="M/VB/ControlsContainer"]
+layout_mode = 2
+tooltip_text = "Pause Timer"
+text = "Pause"
+
+[node name="TimerResetButton" type="Button" parent="M/VB/ControlsContainer"]
+layout_mode = 2
+tooltip_text = "Reset Timer"
+mouse_default_cursor_shape = 2
+text = "Reset"
+
+[node name="TimerLabel" type="Label" parent="M/VB/ControlsContainer"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "err"
+
+[node name="PlayTTSButton" type="Button" parent="M/VB/ControlsContainer"]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "PlayV"
+icon = ExtResource("3_ko7rp")
+expand_icon = true
+
+[node name="BackButton" type="Button" parent="M/VB/ControlsContainer"]
+layout_mode = 2
+text = "Back"
+
+[node name="PassageTextLabel" type="RichTextLabel" parent="M/VB"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+bbcode_enabled = true
+text = "err"
+
+[node name="ExplanationPanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -168.0
+offset_top = -220.0
+offset_right = 168.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Arrow" type="ColorRect" parent="ExplanationPanel"]
+material = SubResource("CanvasItemMaterial_cgi5f")
+layout_mode = 2
+color = Color(0, 0.14, 0.4, 0.121569)
+
+[node name="M" type="MarginContainer" parent="ExplanationPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 6
+
+[node name="DetailsLabel" type="RichTextLabel" parent="ExplanationPanel/M"]
+layout_mode = 2
+bbcode_enabled = true
+text = "err"
+
+[node name="CountdownTimer" type="Timer" parent="."]
+
+[node name="NotificationSoundPlayer" type="AudioStreamPlayer" parent="."]

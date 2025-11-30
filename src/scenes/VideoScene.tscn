@@ -1,0 +1,125 @@
+[gd_scene load_steps=3 format=3 uid="uid://cslqfpy7dhpfq"]
+
+[ext_resource type="Script" path="res://sctipts/VidioScene.gd" id="1_5ab5i"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_s2fxi"]
+font_size = 35
+
+[node name="VidioScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5ab5i")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VB" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 2
+
+[node name="HeaderPanel" type="PanelContainer" parent="VB"]
+layout_mode = 2
+
+[node name="M" type="MarginContainer" parent="VB/HeaderPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_bottom = 5
+
+[node name="TitleLabel" type="Label" parent="VB/HeaderPanel/M"]
+layout_mode = 2
+text = "err"
+
+[node name="VideoPlayer" type="VideoStreamPlayer" parent="VB"]
+layout_mode = 2
+size_flags_vertical = 3
+expand = true
+
+[node name="FooterPanel" type="PanelContainer" parent="VB"]
+layout_mode = 2
+
+[node name="VB_Footer" type="VBoxContainer" parent="VB/FooterPanel"]
+layout_mode = 2
+
+[node name="VideoSlider" type="HSlider" parent="VB/FooterPanel/VB_Footer"]
+layout_mode = 2
+
+[node name="HB_Controls" type="HBoxContainer" parent="VB/FooterPanel/VB_Footer"]
+layout_mode = 2
+alignment = 1
+
+[node name="PlayPauseButton" type="Button" parent="VB/FooterPanel/VB_Footer/HB_Controls"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "err"
+
+[node name="RewindButton" type="Button" parent="VB/FooterPanel/VB_Footer/HB_Controls"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "rewind"
+
+[node name="TimeLabel" type="Label" parent="VB/FooterPanel/VB_Footer/HB_Controls"]
+layout_mode = 2
+text = "err"
+
+[node name="BackButton" type="Button" parent="VB/FooterPanel/VB_Footer/HB_Controls"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "Back"
+
+[node name="AdviceLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.1667
+offset_right = 20.0
+offset_bottom = 11.1667
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_s2fxi")
+
+[node name="PopUpQuizPanel" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -304.0
+offset_top = -166.0
+offset_right = 304.0
+offset_bottom = 166.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VB_Quiz" type="VBoxContainer" parent="PopUpQuizPanel"]
+layout_mode = 2
+
+[node name="QuestionLabel" type="Label" parent="PopUpQuizPanel/VB_Quiz"]
+layout_mode = 2
+text = "err"
+
+[node name="OptionsContainer" type="VBoxContainer" parent="PopUpQuizPanel/VB_Quiz"]
+layout_mode = 2
+
+[node name="ResumeTimer" type="Timer" parent="."]

@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://8aqt0xst63vo"]
+
+[ext_resource type="Script" path="res://sctipts/LevelSelect.gd" id="1_0ftlt"]
+[ext_resource type="PackedScene" uid="uid://bsptuhpqkmau6" path="res://scenes/components/BaseLessonButton.tscn" id="2_aejij"]
+
+[node name="LevelSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0ftlt")
+
+[node name="LessonsContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -206.0
+offset_right = 620.0
+offset_bottom = 206.0
+grow_vertical = 2
+columns = 6
+
+[node name="BaseLessonButton" parent="LessonsContainer" instance=ExtResource("2_aejij")]
+layout_mode = 2
+lesson_id = "1-1"

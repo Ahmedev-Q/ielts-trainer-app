@@ -1,0 +1,61 @@
+[gd_scene load_steps=3 format=3 uid="uid://duh207cuhtw4h"]
+
+[ext_resource type="Script" path="res://sctipts/interactive_water.gd" id="1_b36yr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hxxnp"]
+size = Vector2(45, 667)
+
+[node name="InteractiveWater" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1340.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_b36yr")
+
+[node name="WaterPolygon" type="Polygon2D" parent="."]
+color = Color(0.0470588, 0.564706, 1, 0.780392)
+
+[node name="PullArea" type="Area2D" parent="."]
+position = Vector2(-18, 0)
+
+[node name="C" type="CollisionShape2D" parent="PullArea"]
+shape = SubResource("RectangleShape2D_hxxnp")
+
+[node name="PushArea" type="Area2D" parent="."]
+position = Vector2(-21, 0)
+
+[node name="C" type="CollisionShape2D" parent="PushArea"]
+shape = SubResource("RectangleShape2D_hxxnp")
+debug_color = Color(0.948989, 4.23551e-06, 0.575663, 0.42)
+
+[node name="InteractiveWater_Mirrored" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -1335.0
+offset_right = -771.0
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_b36yr")
+mirrored = true
+
+[node name="WaterPolygon" type="Polygon2D" parent="InteractiveWater_Mirrored"]
+position = Vector2(563, 0)
+color = Color(0.0470588, 0.564706, 1, 0.780392)
+
+[node name="PullArea" type="Area2D" parent="InteractiveWater_Mirrored"]
+position = Vector2(534, 0)
+
+[node name="C" type="CollisionShape2D" parent="InteractiveWater_Mirrored/PullArea"]
+shape = SubResource("RectangleShape2D_hxxnp")
+
+[node name="PushArea" type="Area2D" parent="InteractiveWater_Mirrored"]
+position = Vector2(454, 0)
+
+[node name="C" type="CollisionShape2D" parent="InteractiveWater_Mirrored/PushArea"]
+shape = SubResource("RectangleShape2D_hxxnp")
+debug_color = Color(0.948989, 4.23551e-06, 0.575663, 0.42)

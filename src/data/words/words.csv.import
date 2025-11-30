@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://r0t6n4sh4pkx"
+
+[deps]
+
+files=["res://data/words/words.BE.translation", "res://data/words/words.BE.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADVERBS.translation", "res://data/words/words.PREPOSITIONS.translation", "res://data/words/words.ARTICLES.translation", "res://data/words/words.CONJUNCTIONS.translation"]
+
+source_file="res://data/words/words.csv"
+dest_files=["res://data/words/words.BE.translation", "res://data/words/words.BE.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.N.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.V.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADJ.translation", "res://data/words/words.ADVERBS.translation", "res://data/words/words.PREPOSITIONS.translation", "res://data/words/words.ARTICLES.translation", "res://data/words/words.CONJUNCTIONS.translation"]
+
+[params]
+
+compress=true
+delimiter=0

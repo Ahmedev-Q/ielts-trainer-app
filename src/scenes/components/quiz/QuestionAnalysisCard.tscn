@@ -1,0 +1,51 @@
+[gd_scene load_steps=2 format=3 uid="uid://cv38k4g7cupjj"]
+
+[ext_resource type="Script" path="res://scenes/components/quiz/QuestionAnalysisCard.gd" id="1_c681g"]
+
+[node name="QuestionAnalysisCard" type="PanelContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_c681g")
+
+[node name="M" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VB" type="VBoxContainer" parent="M"]
+layout_mode = 2
+
+[node name="QuestionTextLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+
+[node name="YourAnswerLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+
+[node name="CorrectAnswerLabel" type="Label" parent="M/VB"]
+layout_mode = 2
+text = "err"
+
+[node name="M" type="MarginContainer" parent="M/VB"]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="P" type="Panel" parent="M/VB/M"]
+modulate = Color(0.265361, 0.265361, 0.265361, 1)
+layout_mode = 2
+
+[node name="ExplanationLabel" type="Label" parent="M/VB/M"]
+layout_mode = 2
+text = "err"
+autowrap_mode = 3

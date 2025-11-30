@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://bsptuhpqkmau6"]
+
+[ext_resource type="Script" path="res://scenes/components/BaseLessonButton.gd" id="1_vc0y8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5tk0"]
+bg_color = Color(0.757423, 0.997285, 0.975579, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aluw7"]
+bg_color = Color(0.571366, 0.99369, 0.96497, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rd7pk"]
+bg_color = Color(0.756863, 0.996078, 0.976471, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="Theme" id="Theme_503k6"]
+/styles/normal = SubResource("StyleBoxFlat_g5tk0")
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_focus_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0.139944, 0.334524, 0.344935, 1)
+Button/styles/focus = SubResource("StyleBoxFlat_aluw7")
+Button/styles/hover = SubResource("StyleBoxFlat_aluw7")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_aluw7")
+Button/styles/normal = SubResource("StyleBoxFlat_rd7pk")
+
+[node name="BaseLessonButton" type="Button"]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 100.0
+offset_bottom = 100.0
+theme = SubResource("Theme_503k6")
+script = ExtResource("1_vc0y8")

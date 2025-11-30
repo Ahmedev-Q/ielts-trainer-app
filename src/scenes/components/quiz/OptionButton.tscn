@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b1behe8osxd0o"]
+
+[ext_resource type="Script" path="res://scenes/components/quiz/OptionButton.gd" id="1_63el1"]
+
+[node name="OptionButton" type="Button"]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 33.0
+offset_bottom = 25.0
+script = ExtResource("1_63el1")

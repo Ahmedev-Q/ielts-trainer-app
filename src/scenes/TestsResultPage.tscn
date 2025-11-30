@@ -1,0 +1,102 @@
+[gd_scene load_steps=2 format=3 uid="uid://sv1p48pdr3bq"]
+
+[ext_resource type="Script" path="res://sctipts/TestsResultPage.gd" id="1_dtqhe"]
+
+[node name="TestsResultPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dtqhe")
+
+[node name="VB" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -385.0
+offset_top = -356.0
+offset_right = 385.0
+offset_bottom = 356.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HeaderPanel" type="PanelContainer" parent="VB"]
+layout_mode = 2
+
+[node name="M" type="MarginContainer" parent="VB/HeaderPanel"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_bottom = 30
+
+[node name="VB" type="VBoxContainer" parent="VB/HeaderPanel/M"]
+layout_mode = 2
+
+[node name="ScoreLabel" type="Label" parent="VB/HeaderPanel/M/VB"]
+layout_mode = 2
+text = "err"
+
+[node name="MotivationalLabel" type="Label" parent="VB/HeaderPanel/M/VB"]
+layout_mode = 2
+text = "err"
+
+[node name="AnalysisSection" type="PanelContainer" parent="VB"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="M" type="MarginContainer" parent="VB/AnalysisSection"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="Scroll" type="ScrollContainer" parent="VB/AnalysisSection/M"]
+layout_mode = 2
+
+[node name="AnalysisContainer" type="VBoxContainer" parent="VB/AnalysisSection/M/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ReviewSection" type="PanelContainer" parent="VB"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="M" type="MarginContainer" parent="VB/ReviewSection"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="Scroll" type="ScrollContainer" parent="VB/ReviewSection/M"]
+layout_mode = 2
+
+[node name="ReviewContainer" type="VBoxContainer" parent="VB/ReviewSection/M/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -85.0
+offset_top = -27.5
+offset_bottom = 27.5
+grow_horizontal = 0
+grow_vertical = 2
+text = "Back"

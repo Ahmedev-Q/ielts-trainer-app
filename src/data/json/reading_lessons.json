@@ -1,0 +1,86 @@
+{
+	"level_1": [
+		{
+			"id": "reading-1-1",
+			"title": "The Power of Atomic Habits",
+			"image_path": "res://assets/images/hand.jpg",
+			"text": "The key is to focus on getting 1% better every day. Atomic habits are a powerful concept. They are the small, consistent actions that lead to remarkable results over time. Never underestimate the power of compounding.",
+			"duration_seconds": 20,
+			"explanations": [
+				{
+					"phrase_id": "phrase_1_1_1",
+					"text": "Atomic habits",
+					"details": {
+						"meaning_en": "Tiny, incremental habits that are part of a larger system.",
+						"example": "Drinking a glass of water after waking up is an atomic habit for better hydration.",
+						"pronunciation": "/əˈtɒmɪk ˈhæbɪts/",
+						"meaning_user_lang": "عادات ذرية (صغيرة جدًا) تشكل نظامًا أكبر.",
+						"note": {
+							"level": "important",
+							"text": "This concept was popularized by author James Clear."
+						}
+					}
+				},
+				{
+					"phrase_id": "phrase_1_1_2",
+					"text": "remarkable results",
+					"details": {
+						"meaning_en": "Extraordinary or surprising outcomes.",
+						"example": "Consistent practice led to remarkable results in his performance.",
+						"pronunciation": "/rɪˈmɑːrkəbl rɪˈzʌlts/",
+						"meaning_user_lang": "نتائج مذهلة أو غير عادية.",
+						"note": null
+					}
+				},
+				{
+					"phrase_id": "phrase_1_1_3",
+					"text": "power of compounding",
+					"details": {
+						"meaning_en": "The process where an asset's earnings are reinvested to generate additional earnings over time.",
+						"example": "The power of compounding is evident when you see small savings grow into a large sum.",
+						"pronunciation": "/ˈpaʊər ʌv kəmˈpaʊndɪŋ/",
+						"meaning_user_lang": "قوة التراكم أو الفائدة المركبة.",
+						"note": {
+							"level": "info",
+							"text": "Applies to habits as well as finance."
+						}
+					}
+				}
+			]
+		},
+		{
+			"id": "reading-1-2",
+			"title": "Fundamentals of Rapid Learning",
+			"image_path": "res://assets/images/tirs.jpg",
+			"text": "Rapid learning requires full immersion and deep focus. You must dedicate specific time slots free from distractions. Remember that the quality of study time is far more important than its quantity.",
+			"duration_seconds": 15,
+			"explanations": [
+				{
+					"phrase_id": "phrase_1_2_1",
+					"text": "full immersion",
+					"details": {
+						"meaning_en": "The state of being completely involved in something.",
+						"example": "Language learning is fastest through full immersion in a foreign country.",
+						"pronunciation": "/fʊl ɪˈmɜːrʒn/",
+						"meaning_user_lang": "الانغماس الكامل.",
+						"note": null
+					}
+				},
+				{
+					"phrase_id": "phrase_1_2_2",
+					"text": "deep focus",
+					"details": {
+						"meaning_en": "A state of concentration that pushes your cognitive capabilities to their limit.",
+						"example": "Deep focus is essential for solving complex problems.",
+						"pronunciation": "/diːp ˈfoʊkəs/",
+						"meaning_user_lang": "التركيز العميق.",
+						"note": {
+							"level": "important",
+							"text": "Also known as 'flow state'."
+						}
+					}
+				}
+			]
+		}
+	]
+}

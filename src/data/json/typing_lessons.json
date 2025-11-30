@@ -1,0 +1,203 @@
+{
+  "1": [
+	{
+	  "id": "1-1",
+	  "title": "Home Row: Left Hand Focus (a, s)",
+	  "text": "as as sa sa as as sa sa a s s a a s s a as sa as sa"
+	},
+	{
+	  "id": "1-2",
+	  "title": "Home Row: Left Hand Focus (d, f)",
+	  "text": "df df fd fd df df fd fd d f f d d f f d df fd df fd"
+	},
+	{
+	  "id": "1-3",
+	  "title": "Home Row: Left Hand Combined",
+	  "text": "asdf asdf asdf asdf f-dsa f-dsa f-dsa a s d f a s d f"
+	},
+	{
+	  "id": "1-4",
+	  "title": "Home Row: Right Hand Focus (j, k)",
+	  "text": "jk jk kj kj jk jk kj kj j k k j j k k j jk kj jk kj"
+	},
+	{
+	  "id": "1-5",
+	  "title": "Home Row: Right Hand Focus (l, ;)",
+	  "text": "l; l; ;l ;l l; l; ;l ;l l ; ; l l ; ; l l; ;l l; ;l"
+	},
+	{
+	  "id": "1-6",
+	  "title": "Home Row: Right Hand Combined",
+	  "text": "jkl; jkl; jkl; jkl; ;-lkj ;-lkj ;-lkj j k l ; j k l ;"
+	},
+	{
+	  "id": "1-7",
+	  "title": "Home Row: Both Hands Practice",
+	  "text": "asdf jkl; asdf jkl; a j s k d l f ; a j s k d l f ;"
+	},
+	{
+	  "id": "1-8",
+	  "title": "Home Row: Introducing G & H",
+	  "text": "fgf jhj fgf jhj gh hg gh hg; g a h; f a g; j a h;"
+	},
+	{
+	  "id": "1-9",
+	  "title": "Home Row: Words Practice",
+	  "text": "a sad lad; a glad dad; ask a lad; a sad lass; has a flask; a fall; ask all lads; glad"
+	},
+	{
+	  "id": "1-10",
+	  "title": "Home Row: Simple Sentences",
+	  "text": "a sad lad asks a dad for a flask; a glad lass has a gas lamp; dad adds a flask; ask a sad dad;"
+	},
+	{
+	  "id": "1-11",
+	  "title": "Top Row: Left Hand (q, w, e, r)",
+	  "text": "qwer qwer qwer qwer r-ewq r-ewq r-ewq q w e r q w e r"
+	},
+	{
+	  "id": "1-12",
+	  "title": "Top Row: Right Hand (u, i, o, p)",
+	  "text": "uiop uiop uiop uiop p-oiu p-oiu p-oiu u i o p u i o p"
+	},
+	{
+	  "id": "1-13",
+	  "title": "Top Row: Introducing T & Y",
+	  "text": "tr tr yj yj ft ft jy jy; try yet; true type; quiet party; your trip;"
+	},
+	{
+	  "id": "1-14",
+	  "title": "Top & Home Row Integration",
+	  "text": "water soil fire earth; power quest; he quit his old post; she wrote a letter; a true poet;"
+	},
+	{
+	  "id": "1-15",
+	  "title": "Top & Home Row Sentences",
+	  "text": "we require proper tools for the quest; your last joke was quite powerful; she left her post;"
+	},
+	{
+	  "id": "1-16",
+	  "title": "Bottom Row: Left Hand (z, x, c, v)",
+	  "text": "zxcv zxcv zxcv zxcv v-cxz v-cxz v-cxz z x c v z x c v"
+	},
+	{
+	  "id": "1-17",
+	  "title": "Bottom Row: Right Hand (b, n, m)",
+	  "text": "bnm bnm bnm bnm mnb mnb mnb b n m b n m b n m"
+	},
+	{
+	  "id": "1-18",
+	  "title": "Bottom Row Integration",
+	  "text": "a brave man; a very big cat; a calm breeze; a clear vision; a complex puzzle; zoom back;"
+	},
+	{
+	  "id": "1-19",
+	  "title": "All Rows: Mixed Words",
+	  "text": "keyboard practice helps develop amazing muscle memory; quick brown fox jumps over the lazy dog;"
+	},
+	{
+	  "id": "1-20",
+	  "title": "All Rows: Final Review",
+	  "text": "pack my box with five dozen liquor jugs; the job requires extra pluck and zeal from every young wage earner;"
+	}
+  ],
+  "2": [
+	{
+	  "id": "2-1",
+	  "title": "Capital Letters: Left Shift",
+	  "text": "A S D F G; A Sad Lad; A Glad Dad; A Flask; A Lass; A Great Day; A Fine Art;"
+	},
+	{
+	  "id": "2-2",
+	  "title": "Capital Letters: Right Shift",
+	  "text": "J K L H; John; London; Paris; He; I; The Quick Brown Fox; A Big Jar;"
+	},
+	{
+	  "id": "2-3",
+	  "title": "Capital Letters: Sentences",
+	  "text": "My name is Alex. I live in New York. London is the capital of the United Kingdom. Paris is in France."
+	},
+	{
+	  "id": "2-4",
+	  "title": "Numbers: 1, 2, 3",
+	  "text": "1 2 3; 11 22 33; 123 321; 1 and 2 and 3; 1 2 3 1 2 3; count 1 2 3;"
+	},
+	{
+	  "id": "2-5",
+	  "title": "Numbers: 4, 5, 6",
+	  "text": "4 5 6; 44 55 66; 456 654; 4 plus 5 is not 6; 4 5 6 4 5 6; page 4 5 6;"
+	},
+	{
+	  "id": "2-6",
+	  "title": "Numbers: 7, 8, 9, 0",
+	  "text": "7 8 9 0; 77 88 99 00; 7890 0987; call 911; the year 1990; order 8 or 7;"
+	},
+	{
+	  "id": "2-7",
+	  "title": "Numbers and Words",
+	  "text": "I have 2 apples and 3 oranges. The meeting is at 10:30 AM. There are 7 days in a week. He is 40 years old."
+	},
+	{
+	  "id": "2-8",
+	  "title": "Symbol: Period (.)",
+	  "text": "End of the line. This is a test. Stop. Go. Wait. Read the sentence. It is simple. End."
+	},
+	{
+	  "id": "2-9",
+	  "title": "Symbol: Comma (,)",
+	  "text": "Red, green, and blue. He ran, but she walked. First, open the book. Then, read the page."
+	},
+	{
+	  "id": "2-10",
+	  "title": "Symbols: Period and Comma Review",
+	  "text": "Hello, world. My name is Sam. I like apples, oranges, and bananas. This is a test, so focus."
+	},
+	{
+	  "id": "2-11",
+	  "title": "Symbol: Question Mark (?)",
+	  "text": "What is your name? Are you sure? Is this the final test? Where are you going? Why?"
+	},
+	{
+	  "id": "2-12",
+	  "title": "Symbol: Exclamation Mark (!)",
+	  "text": "Wow! That's amazing! Stop! Look out! Great job! I am so excited! Yes!"
+	},
+	{
+	  "id": "2-13",
+	  "title": "Symbol: Apostrophe (')",
+	  "text": "I'm here. It's a beautiful day. He's running. She's a doctor. Don't stop. Can't wait."
+	},
+	{
+	  "id": "2-14",
+	  "title": "Symbol: Quotation Marks (\"",
+	  "text": "He said, \"Hello, world.\" She asked, \"What time is it?\" \"I'm ready,\" I replied."
+	},
+	{
+	  "id": "2-15",
+	  "title": "Common Symbols Review",
+	  "text": "She yelled, \"Stop!\" Then she asked, \"Are you okay?\" I said, \"I'm fine, thanks.\""
+	},
+	{
+	  "id": "2-16",
+	  "title": "Financial Symbols: Dollar ($) & Percent (%)",
+	  "text": "The total is $99.99. A 20% discount. He earns $50,000 per year. The interest rate is 5%."
+	},
+	{
+	  "id": "2-17",
+	  "title": "Programming Symbols: Parentheses & Brackets",
+	  "text": "function() { return [1, 2, 3]; } This is a test (and it works). Use (parentheses) and [brackets]."
+	},
+	{
+	  "id": "2-18",
+	  "title": "Full Keyboard Test",
+	  "text": "The user's email is 'test@example.com'. The password is 'P@ssw0rd123!'. (Please check the file path: C:\\Users\\Test)."
+	}
+  ],
+  "3": [],
+  "4": [],
+  "5": [],
+  "6": [],
+  "7": [],
+  "8": [],
+  "9": []
+}

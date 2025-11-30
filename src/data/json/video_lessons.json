@@ -1,0 +1,22 @@
+{
+  "video-1-1": {
+	"title": "At the Airport: Checking In",
+	"video_path": "res://assets/videos/V.mp4",
+	"advice": "Listen for key phrases like 'passport', 'ticket', and 'destination'.",
+	"pop_up_quiz": {
+	  "timestamp": 15.0,
+	  "rewind_on_fail": 5.0,
+	  "question_text": "What did the man ask for at the check-in counter?",
+	  "options": [
+		{ "text": "correct", "is_correct": true },
+		{ "text": "not", "is_correct": false },
+		{ "text": "no", "is_correct": false }
+	  ]
+	}
+  },
+  "video-1-2": {
+	"title": "Ordering Food at a Restaurant",
+	"video_path": "res://assets/videos/V.mp4",
+	"advice": "Pay attention to how questions are asked, like 'Can I get...?' or 'I would like...'"
+  }
+}

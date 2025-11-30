@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbkx1y0i8v2wp"]
+
+[ext_resource type="Script" path="res://sctipts/TestScene.gd" id="1_5cl51"]
+
+[node name="TestScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5cl51")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -595.5
+offset_top = -274.5
+offset_right = 595.5
+offset_bottom = 274.5
+grow_horizontal = 2
+grow_vertical = 2
+bbcode_enabled = true
+text = "Hello World. [u][meta=my_data]This part should be interactive.[/meta][/u]"

@@ -1,0 +1,39 @@
+{
+  "quiz_1-3": {
+	"title": "Level 1 - Basics Quiz",
+	"success_score_percent": 75,
+	"questions": [
+	  {
+		"type": "multiple_choice_text",
+		"question_text": "Which sentence uses 'despite' correctly?",
+		"options": [
+		  { "text": "He went out despite of the rain.", "is_correct": false },
+		  { "text": "He went out despite the rain.", "is_correct": true },
+		  { "text": "He went out despite it was raining.", "is_correct": false }
+		],
+		"explanation": "The word 'despite' is a preposition and is followed by a noun or a gerund (-ing form), not a full clause or 'of'."
+	  },
+	  {
+		"type": "multiple_choice_text",
+		"question_text": "I am very good ___ painting.",
+		"options": [
+		  { "text": "at", "is_correct": true },
+		  { "text": "in", "is_correct": false },
+		  { "text": "on", "is_correct": false },
+		  { "text": "for", "is_correct": false }
+		],
+		"explanation": "The correct preposition to use with 'good' to describe a skill is 'at'. (e.g., good at sports, good at math)."
+	  },
+	  {
+		"type": "multiple_choice_text",
+		"question_text": "If I ___ you, I would study more.",
+		"options": [
+		  { "text": "was", "is_correct": false },
+		  { "text": "am", "is_correct": false },
+		  { "text": "were", "is_correct": true }
+		],
+		"explanation": "In the second conditional (hypothetical situations), it is grammatically correct to use 'were' for all subjects, including 'I', 'he', and 'she'."
+	  }
+	]
+  }
+}
