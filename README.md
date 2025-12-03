@@ -51,7 +51,7 @@ To run this project locally, you will need the Godot Engine installed.
 
 1.  **Clone the repository:**
     ```bash
-    git clone [YOUR_REPOSITORY_URL_HERE]
+    git clone [https://github.com/Ahmedev-Q/ielts-prep-app.git]
     ```
 2.  **Download Godot Engine:**
     Ensure you have **Godot Engine version 4.3 or later** installed.
