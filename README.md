@@ -50,16 +50,17 @@ The roadmap for the IELTS Trainer App includes:
 To run this project locally, you will need the Godot Engine installed.
 
 1.  **Clone the repository:**
+   git clone 
     ```bash
-    git clone [https://github.com/Ahmedev-Q/ielts-prep-app.git]
+    https://github.com/Ahmedev-Q/ielts-prep-app/tree/main/src
     ```
-2.  **Download Godot Engine:**
+3.  **Download Godot Engine:**
     Ensure you have **Godot Engine version 4.3 or later** installed.
-3.  **Open the Project:**
+4.  **Open the Project:**
     *   Launch the Godot Engine editor.
     *   Click **"Import"** and navigate to the cloned project directory.
     *   Select the `project.godot` file to import the project.
-4.  **Run the Application:**
+5.  **Run the Application:**
     *   Once imported, open the project in the editor.
     *   Press the **"Run Project"** button (F5) to start the application.
 
